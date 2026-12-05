@@ -6,6 +6,14 @@
   <description>Независимые обзоры смартфонов, железа, гаджетов и бытовой техники</description>
   <language>ru-RU</language>
   <item>
+    <title><![CDATA[How to train your robot, with Odyssey CEO Oliver Cameron]]></title>
+    <link>https://piar0zz.github.io/site-tech/#how-to-train-your-robot-with-odyssey-ceo-oliver-cameron</link>
+    <guid>https://piar0zz.github.io/site-tech/#how-to-train-your-robot-with-odyssey-ceo-oliver-cameron</guid>
+    <description><![CDATA[We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that c...]]></description>
+    <category>Бытовая техника</category>
+    <pubDate>05.12.2026</pubDate>
+  </item>
+  <item>
     <title><![CDATA[TSMC breaks ground on fifth Arizona chipmaking plant]]></title>
     <link>https://piar0zz.github.io/site-tech/#tsmc-breaks-ground-on-fifth-arizona-chipmaking-plant</link>
     <guid>https://piar0zz.github.io/site-tech/#tsmc-breaks-ground-on-fifth-arizona-chipmaking-plant</guid>
@@ -235,14 +243,6 @@
     <guid>https://piar0zz.github.io/site-tech/#heres-what-its-like-to-use-audio-intelligence-on-the-apple-w</guid>
     <description><![CDATA[It's impossible to paint a full picture of what Audio Intelligence on the Apple Watch Series 12 and Ultra 4 will be right now. The watchOS 27.3 developer beta just dropped earlier this afternoon, and ...]]></description>
     <category>Железо</category>
-    <pubDate>03.11.2026</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Redmagic upgrades its liquid-cooled gaming phone with extra RGBs]]></title>
-    <link>https://piar0zz.github.io/site-tech/#redmagic-upgrades-its-liquid-cooled-gaming-phone-with-extra-</link>
-    <guid>https://piar0zz.github.io/site-tech/#redmagic-upgrades-its-liquid-cooled-gaming-phone-with-extra-</guid>
-    <description><![CDATA[After introducing true liquid cooling to its gaming phones last year, Redmagic is upping the ante in its 12 Pro by building RGB lights into the transparent cooling loop, too. And they work! Sort of. T...]]></description>
-    <category>Смартфоны</category>
     <pubDate>03.11.2026</pubDate>
   </item>
 </channel>
