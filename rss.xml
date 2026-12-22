@@ -6,6 +6,14 @@
   <description>Независимые обзоры смартфонов, железа, гаджетов и бытовой техники</description>
   <language>ru-RU</language>
   <item>
+    <title><![CDATA[Xbox is down, stopping users from signing in and playing games]]></title>
+    <link>https://piar0zz.github.io/site-tech/#xbox-is-down-stopping-users-from-signing-in-and-playing-game</link>
+    <guid>https://piar0zz.github.io/site-tech/#xbox-is-down-stopping-users-from-signing-in-and-playing-game</guid>
+    <description><![CDATA[Xbox Live is currently experiencing a "major" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox su...]]></description>
+    <category>Гаджеты</category>
+    <pubDate>22.12.2026</pubDate>
+  </item>
+  <item>
     <title><![CDATA[Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards]]></title>
     <link>https://piar0zz.github.io/site-tech/#linux-74-launches-with-hdmi-21-support-for-amd-graphics-card</link>
     <guid>https://piar0zz.github.io/site-tech/#linux-74-launches-with-hdmi-21-support-for-amd-graphics-card</guid>
@@ -236,14 +244,6 @@
     <description><![CDATA[After finding recent versions of Apple's iPads and HomePods much easier to disassemble for battery replacements or other repairs, iFixit assumed it would be the same story for Apple's new HomeView hub...]]></description>
     <category>Бытовая техника</category>
     <pubDate>18.11.2026</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Congress wants to tighten export rules on AI chips after Nvidia spy scandal]]></title>
-    <link>https://piar0zz.github.io/site-tech/#congress-wants-to-tighten-export-rules-on-ai-chips-after-nvi</link>
-    <guid>https://piar0zz.github.io/site-tech/#congress-wants-to-tighten-export-rules-on-ai-chips-after-nvi</guid>
-    <description><![CDATA[Unsurprisingly, following the scandal involving now-former Nvidia CEO Jensen Huang and a suspected Chinese spy, Congress is looking to further restrict exports of AI chips. Both Democrats and Republic...]]></description>
-    <category>Гаджеты</category>
-    <pubDate>15.11.2026</pubDate>
   </item>
 </channel>
 </rss>
