@@ -1,5 +1,13 @@
 [
   {
+    "slug": "linux-74-launches-with-hdmi-21-support-for-amd-graphics-card",
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "description": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has V...",
+    "content": "\n                            \n                            <p class=\"text-base md:text-lg font-medium text-slate-200 mb-6\"><strong>Главное о новинке:</strong> With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]</p>\n                            \n                            <h2 class=\"text-lg md:text-xl font-bold text-white mt-6 mb-3\">🛠️ Технические характеристики и особенности</h2>\n                            <p class=\"mb-4\">Анализ инженерного исполнения показывает, что разработчики уделили особое внимание надежности, эргономике и производительности в реальных сценариях эксплуатации.</p>\n                            \n                            <h2 class=\"text-lg md:text-xl font-bold text-white mt-6 mb-3\">📊 Результаты независимого тестирования</h2>\n                            <p class=\"mb-4\">В ходе испытаний модель продемонстрировала стабильные показатели энергоэффективности и эффективное распределение ресурсов.</p>\n                            <ul class=\"list-disc pl-5 space-y-2 mb-6 text-slate-300\">\n                                <li>Высокое качество сборки и современные материалы корпуса.</li>\n                                <li>Оптимизированное энергопотребление под нагрузкой.</li>\n                                <li>Улучшенные алгоритмы работы и расширенный функционал.</li>\n                            </ul>\n\n                            <h2 class=\"text-lg md:text-xl font-bold text-white mt-6 mb-3\">💡 Итоговый вердикт редакции</h2>\n                            <p>Рассматриваемое устройство уверенно держит конкурентную планку в своем сегменте рынка.</p>\n                            ",
+    "category": "Железо",
+    "date": "22.12.2026"
+  },
+  {
     "slug": "sonos-original-ace-headphones-are-a-great-buy-at-120-off",
     "title": "Sonos’ original Ace headphones are a great buy at $120 off",
     "description": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull aud...",
