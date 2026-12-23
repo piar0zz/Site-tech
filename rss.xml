@@ -6,6 +6,22 @@
   <description>Независимые обзоры смартфонов, железа, гаджетов и бытовой техники</description>
   <language>ru-RU</language>
   <item>
+    <title><![CDATA[This $99 phone has a vibe-codable OS]]></title>
+    <link>https://piar0zz.github.io/site-tech/#this-99-phone-has-a-vibe-codable-os</link>
+    <guid>https://piar0zz.github.io/site-tech/#this-99-phone-has-a-vibe-codable-os</guid>
+    <description><![CDATA[Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offe...]]></description>
+    <category>Смартфоны</category>
+    <pubDate>23.12.2026</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[Meta is glasslighting me on smart glasses privacy]]></title>
+    <link>https://piar0zz.github.io/site-tech/#meta-is-glasslighting-me-on-smart-glasses-privacy</link>
+    <guid>https://piar0zz.github.io/site-tech/#meta-is-glasslighting-me-on-smart-glasses-privacy</guid>
+    <description><![CDATA[Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should'...]]></description>
+    <category>Гаджеты</category>
+    <pubDate>23.12.2026</pubDate>
+  </item>
+  <item>
     <title><![CDATA[Xbox service is ‘back to normal’ after this morning’s outage]]></title>
     <link>https://piar0zz.github.io/site-tech/#xbox-service-is-back-to-normal-after-this-mornings-outage</link>
     <guid>https://piar0zz.github.io/site-tech/#xbox-service-is-back-to-normal-after-this-mornings-outage</guid>
@@ -228,22 +244,6 @@
     <description><![CDATA[Xiaomi introduced a second screen to its flagship phones with last year's 17 Pros, but didn't release them outside China. That means the new 18 Pro and Pro Max are the first chance I've had to find ou...]]></description>
     <category>Смартфоны</category>
     <pubDate>21.11.2026</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Why the robots are ditching Uber]]></title>
-    <link>https://piar0zz.github.io/site-tech/#why-the-robots-are-ditching-uber</link>
-    <guid>https://piar0zz.github.io/site-tech/#why-the-robots-are-ditching-uber</guid>
-    <description><![CDATA[In a late August earnings call, Uber CEO Dara Khosrowshahi sounded optimistic about his company's "very strong" partnership with Waymo, the global leader in autonomous robotaxis. The two companies had...]]></description>
-    <category>Бытовая техника</category>
-    <pubDate>20.11.2026</pubDate>
-  </item>
-  <item>
-    <title><![CDATA[Signal is blocking Gemini and Siri AI from reading your screen]]></title>
-    <link>https://piar0zz.github.io/site-tech/#signal-is-blocking-gemini-and-siri-ai-from-reading-your-scre</link>
-    <guid>https://piar0zz.github.io/site-tech/#signal-is-blocking-gemini-and-siri-ai-from-reading-your-scre</guid>
-    <description><![CDATA[Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data. The agentic AI capabilities built into o...]]></description>
-    <category>Гаджеты</category>
-    <pubDate>20.11.2026</pubDate>
   </item>
 </channel>
 </rss>
